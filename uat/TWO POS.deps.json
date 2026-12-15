@@ -6,7 +6,7 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v7.0": {
-      "TWO POS/1.0.0.83": {
+      "TWO POS/1.0.0.85": {
         "dependencies": {
           "CommunityToolkit.Mvvm": "8.2.2",
           "ESCPOS_NET": "3.0.0",
@@ -50,7 +50,8 @@
         "runtime": {
           "lib/netstandard1.3/Common.Logging.dll": {
             "assemblyVersion": "3.4.1.0",
-            "fileVersion": "3.4.0.0"
+            "fileVersion": "3.4.0.0",
+            "localPath": "Common.Logging.dll"
           }
         }
       },
@@ -58,7 +59,8 @@
         "runtime": {
           "lib/netstandard1.0/Common.Logging.Core.dll": {
             "assemblyVersion": "3.4.1.0",
-            "fileVersion": "3.4.0.0"
+            "fileVersion": "3.4.0.0",
+            "localPath": "Common.Logging.Core.dll"
           }
         }
       },
@@ -66,7 +68,8 @@
         "runtime": {
           "lib/net6.0/CommunityToolkit.Mvvm.dll": {
             "assemblyVersion": "8.2.0.0",
-            "fileVersion": "8.2.2.1"
+            "fileVersion": "8.2.2.1",
+            "localPath": "CommunityToolkit.Mvvm.dll"
           }
         }
       },
@@ -74,7 +77,8 @@
         "runtime": {
           "lib/net7.0/FFImageLoading.Compat.dll": {
             "assemblyVersion": "3.0.0.0",
-            "fileVersion": "3.0.0.0"
+            "fileVersion": "3.0.0.0",
+            "localPath": "FFImageLoading.Compat.dll"
           }
         }
       },
@@ -85,7 +89,8 @@
         "runtime": {
           "lib/netstandard2.0/Google.Api.CommonProtos.dll": {
             "assemblyVersion": "2.15.0.0",
-            "fileVersion": "2.15.0.0"
+            "fileVersion": "2.15.0.0",
+            "localPath": "Google.Api.CommonProtos.dll"
           }
         }
       },
@@ -97,7 +102,8 @@
         "runtime": {
           "lib/netstandard2.0/Google.Api.Gax.dll": {
             "assemblyVersion": "4.8.0.0",
-            "fileVersion": "4.8.0.0"
+            "fileVersion": "4.8.0.0",
+            "localPath": "Google.Api.Gax.dll"
           }
         }
       },
@@ -113,7 +119,8 @@
         "runtime": {
           "lib/netstandard2.0/Google.Api.Gax.Grpc.dll": {
             "assemblyVersion": "4.8.0.0",
-            "fileVersion": "4.8.0.0"
+            "fileVersion": "4.8.0.0",
+            "localPath": "Google.Api.Gax.Grpc.dll"
           }
         }
       },
@@ -124,7 +131,8 @@
         "runtime": {
           "lib/net6.0/Google.Apis.dll": {
             "assemblyVersion": "1.67.0.0",
-            "fileVersion": "1.67.0.0"
+            "fileVersion": "1.67.0.0",
+            "localPath": "Google.Apis.dll"
           }
         }
       },
@@ -137,7 +145,8 @@
         "runtime": {
           "lib/net6.0/Google.Apis.Auth.dll": {
             "assemblyVersion": "1.67.0.0",
-            "fileVersion": "1.67.0.0"
+            "fileVersion": "1.67.0.0",
+            "localPath": "Google.Apis.Auth.dll"
           }
         }
       },
@@ -148,7 +157,8 @@
         "runtime": {
           "lib/net6.0/Google.Apis.Core.dll": {
             "assemblyVersion": "1.67.0.0",
-            "fileVersion": "1.67.0.0"
+            "fileVersion": "1.67.0.0",
+            "localPath": "Google.Apis.Core.dll"
           }
         }
       },
@@ -160,7 +170,8 @@
         "runtime": {
           "lib/netstandard2.0/Google.Cloud.Firestore.dll": {
             "assemblyVersion": "3.6.0.0",
-            "fileVersion": "3.6.0.0"
+            "fileVersion": "3.6.0.0",
+            "localPath": "Google.Cloud.Firestore.dll"
           }
         }
       },
@@ -173,7 +184,8 @@
         "runtime": {
           "lib/netstandard2.0/Google.Cloud.Firestore.V1.dll": {
             "assemblyVersion": "3.6.0.0",
-            "fileVersion": "3.6.0.0"
+            "fileVersion": "3.6.0.0",
+            "localPath": "Google.Cloud.Firestore.V1.dll"
           }
         }
       },
@@ -184,7 +196,8 @@
         "runtime": {
           "lib/netstandard2.0/Google.Cloud.Location.dll": {
             "assemblyVersion": "2.2.0.0",
-            "fileVersion": "2.2.0.0"
+            "fileVersion": "2.2.0.0",
+            "localPath": "Google.Cloud.Location.dll"
           }
         }
       },
@@ -195,7 +208,8 @@
         "runtime": {
           "lib/netstandard2.0/Google.LongRunning.dll": {
             "assemblyVersion": "3.2.0.0",
-            "fileVersion": "3.2.0.0"
+            "fileVersion": "3.2.0.0",
+            "localPath": "Google.LongRunning.dll"
           }
         }
       },
@@ -203,7 +217,8 @@
         "runtime": {
           "lib/net5.0/Google.Protobuf.dll": {
             "assemblyVersion": "3.25.0.0",
-            "fileVersion": "3.25.0.0"
+            "fileVersion": "3.25.0.0",
+            "localPath": "Google.Protobuf.dll"
           }
         }
       },
@@ -215,7 +230,8 @@
         "runtime": {
           "lib/netstandard2.0/Grpc.Auth.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.60.0.0"
+            "fileVersion": "2.60.0.0",
+            "localPath": "Grpc.Auth.dll"
           }
         }
       },
@@ -223,7 +239,8 @@
         "runtime": {
           "lib/netstandard2.1/Grpc.Core.Api.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.60.0.0"
+            "fileVersion": "2.60.0.0",
+            "localPath": "Grpc.Core.Api.dll"
           }
         }
       },
@@ -235,7 +252,8 @@
         "runtime": {
           "lib/net7.0/Grpc.Net.Client.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.60.0.0"
+            "fileVersion": "2.60.0.0",
+            "localPath": "Grpc.Net.Client.dll"
           }
         }
       },
@@ -246,7 +264,8 @@
         "runtime": {
           "lib/net7.0/Grpc.Net.Common.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.60.0.0"
+            "fileVersion": "2.60.0.0",
+            "localPath": "Grpc.Net.Common.dll"
           }
         }
       },
@@ -254,7 +273,8 @@
         "runtime": {
           "lib/netcoreapp3.1/HtmlToXaml.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.0.0.0"
+            "fileVersion": "1.0.0.0",
+            "localPath": "HtmlToXaml.dll"
           }
         }
       },
@@ -262,7 +282,8 @@
         "runtime": {
           "lib/netstandard1.3/System.Net.IPNetwork.dll": {
             "assemblyVersion": "2.1.2.0",
-            "fileVersion": "2.1.2.0"
+            "fileVersion": "2.1.2.0",
+            "localPath": "System.Net.IPNetwork.dll"
           }
         }
       },
@@ -270,7 +291,8 @@
         "runtime": {
           "lib/netcoreapp3.0/LoadingIndicators.WPF.dll": {
             "assemblyVersion": "1.0.1.0",
-            "fileVersion": "1.0.1.0"
+            "fileVersion": "1.0.1.0",
+            "localPath": "LoadingIndicators.WPF.dll"
           }
         }
       },
@@ -283,7 +305,8 @@
         "runtime": {
           "lib/net6.0-windows7.0/LottieSharp.dll": {
             "assemblyVersion": "2.4.0.0",
-            "fileVersion": "2.4.0.0"
+            "fileVersion": "2.4.0.0",
+            "localPath": "LottieSharp.dll"
           }
         }
       },
@@ -294,7 +317,8 @@
         "runtime": {
           "lib/netstandard2.0/Makaretu.Dns.dll": {
             "assemblyVersion": "2.0.1.0",
-            "fileVersion": "2.0.1.0"
+            "fileVersion": "2.0.1.0",
+            "localPath": "Makaretu.Dns.dll"
           }
         }
       },
@@ -308,7 +332,8 @@
         "runtime": {
           "lib/netstandard2.0/Makaretu.Dns.Multicast.dll": {
             "assemblyVersion": "0.27.0.0",
-            "fileVersion": "0.27.0.0"
+            "fileVersion": "0.27.0.0",
+            "localPath": "Makaretu.Dns.Multicast.dll"
           }
         }
       },
@@ -319,7 +344,8 @@
         "runtime": {
           "lib/net7.0/Microsoft.AspNetCore.Connections.Abstractions.dll": {
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.1223.47922"
+            "fileVersion": "7.0.1223.47922",
+            "localPath": "Microsoft.AspNetCore.Connections.Abstractions.dll"
           }
         }
       },
@@ -332,7 +358,8 @@
         "runtime": {
           "lib/net7.0/Microsoft.AspNetCore.Http.Connections.Client.dll": {
             "assemblyVersion": "7.0.12.0",
-            "fileVersion": "7.0.1223.47922"
+            "fileVersion": "7.0.1223.47922",
+            "localPath": "Microsoft.AspNetCore.Http.Connections.Client.dll"
           }
         }
       },
@@ -343,7 +370,8 @@
         "runtime": {
           "lib/net7.0/Microsoft.AspNetCore.Http.Connections.Common.dll": {
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.1223.47922"
+            "fileVersion": "7.0.1223.47922",
+            "localPath": "Microsoft.AspNetCore.Http.Connections.Common.dll"
           }
         }
       },
@@ -355,7 +383,8 @@
         "runtime": {
           "lib/net7.0/Microsoft.AspNetCore.SignalR.Client.dll": {
             "assemblyVersion": "7.0.12.0",
-            "fileVersion": "7.0.1223.47922"
+            "fileVersion": "7.0.1223.47922",
+            "localPath": "Microsoft.AspNetCore.SignalR.Client.dll"
           }
         }
       },
@@ -367,7 +396,8 @@
         "runtime": {
           "lib/net7.0/Microsoft.AspNetCore.SignalR.Client.Core.dll": {
             "assemblyVersion": "7.0.12.0",
-            "fileVersion": "7.0.1223.47922"
+            "fileVersion": "7.0.1223.47922",
+            "localPath": "Microsoft.AspNetCore.SignalR.Client.Core.dll"
           }
         }
       },
@@ -379,7 +409,8 @@
         "runtime": {
           "lib/net7.0/Microsoft.AspNetCore.SignalR.Common.dll": {
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.1223.47922"
+            "fileVersion": "7.0.1223.47922",
+            "localPath": "Microsoft.AspNetCore.SignalR.Common.dll"
           }
         }
       },
@@ -390,7 +421,8 @@
         "runtime": {
           "lib/net7.0/Microsoft.AspNetCore.SignalR.Protocols.Json.dll": {
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.1223.47922"
+            "fileVersion": "7.0.1223.47922",
+            "localPath": "Microsoft.AspNetCore.SignalR.Protocols.Json.dll"
           }
         }
       },
@@ -398,7 +430,8 @@
         "runtime": {
           "lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.21.52210"
+            "fileVersion": "6.0.21.52210",
+            "localPath": "Microsoft.Bcl.AsyncInterfaces.dll"
           }
         }
       },
@@ -409,7 +442,8 @@
         "runtime": {
           "lib/net6.0/Microsoft.Data.Sqlite.dll": {
             "assemblyVersion": "7.0.5.0",
-            "fileVersion": "7.0.523.16503"
+            "fileVersion": "7.0.523.16503",
+            "localPath": "Microsoft.Data.Sqlite.dll"
           }
         }
       },
@@ -420,7 +454,8 @@
         "runtime": {
           "lib/net6.0/Microsoft.EntityFrameworkCore.dll": {
             "assemblyVersion": "7.0.5.0",
-            "fileVersion": "7.0.523.16503"
+            "fileVersion": "7.0.523.16503",
+            "localPath": "Microsoft.EntityFrameworkCore.dll"
           }
         }
       },
@@ -428,7 +463,8 @@
         "runtime": {
           "lib/net6.0/Microsoft.EntityFrameworkCore.Abstractions.dll": {
             "assemblyVersion": "7.0.5.0",
-            "fileVersion": "7.0.523.16503"
+            "fileVersion": "7.0.523.16503",
+            "localPath": "Microsoft.EntityFrameworkCore.Abstractions.dll"
           }
         }
       },
@@ -439,7 +475,8 @@
         "runtime": {
           "lib/net6.0/Microsoft.EntityFrameworkCore.Relational.dll": {
             "assemblyVersion": "7.0.5.0",
-            "fileVersion": "7.0.523.16503"
+            "fileVersion": "7.0.523.16503",
+            "localPath": "Microsoft.EntityFrameworkCore.Relational.dll"
           }
         }
       },
@@ -452,7 +489,8 @@
         "runtime": {
           "lib/net6.0/Microsoft.EntityFrameworkCore.Sqlite.dll": {
             "assemblyVersion": "7.0.5.0",
-            "fileVersion": "7.0.523.16503"
+            "fileVersion": "7.0.523.16503",
+            "localPath": "Microsoft.EntityFrameworkCore.Sqlite.dll"
           }
         }
       },
@@ -460,7 +498,8 @@
         "runtime": {
           "lib/net7.0/Microsoft.Extensions.Configuration.Binder.dll": {
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.323.6910"
+            "fileVersion": "7.0.323.6910",
+            "localPath": "Microsoft.Extensions.Configuration.Binder.dll"
           }
         }
       },
@@ -468,7 +507,8 @@
         "runtime": {
           "lib/net7.0/Microsoft.Extensions.DependencyModel.dll": {
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.22.51805"
+            "fileVersion": "7.0.22.51805",
+            "localPath": "Microsoft.Extensions.DependencyModel.dll"
           }
         }
       },
@@ -476,7 +516,8 @@
         "runtime": {
           "lib/net7.0/Microsoft.Extensions.Features.dll": {
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.1223.47922"
+            "fileVersion": "7.0.1223.47922",
+            "localPath": "Microsoft.Extensions.Features.dll"
           }
         }
       },
@@ -489,7 +530,8 @@
         "runtime": {
           "lib/net7.0/Microsoft.Extensions.Hosting.dll": {
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.323.6910"
+            "fileVersion": "7.0.323.6910",
+            "localPath": "Microsoft.Extensions.Hosting.dll"
           }
         }
       },
@@ -497,7 +539,8 @@
         "runtime": {
           "lib/net7.0/Microsoft.Extensions.Logging.Abstractions.dll": {
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.723.27404"
+            "fileVersion": "7.0.723.27404",
+            "localPath": "Microsoft.Extensions.Logging.Abstractions.dll"
           }
         }
       },
@@ -505,7 +548,8 @@
         "runtime": {
           "lib/net7.0/Microsoft.Extensions.Options.dll": {
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.323.6910"
+            "fileVersion": "7.0.323.6910",
+            "localPath": "Microsoft.Extensions.Options.dll"
           }
         }
       },
@@ -513,7 +557,8 @@
         "runtime": {
           "lib/net6.0-windows7.0/Microsoft.Xaml.Behaviors.dll": {
             "assemblyVersion": "1.1.0.0",
-            "fileVersion": "1.1.135.29210"
+            "fileVersion": "1.1.135.29210",
+            "localPath": "Microsoft.Xaml.Behaviors.dll"
           }
         }
       },
@@ -521,7 +566,8 @@
         "runtime": {
           "lib/net6.0/Newtonsoft.Json.dll": {
             "assemblyVersion": "13.0.0.0",
-            "fileVersion": "13.0.3.27908"
+            "fileVersion": "13.0.3.27908",
+            "localPath": "Newtonsoft.Json.dll"
           }
         }
       },
@@ -529,7 +575,8 @@
         "runtime": {
           "lib/net7.0/NullFX.CRC.dll": {
             "assemblyVersion": "1.1.8.0",
-            "fileVersion": "1.1.8.0"
+            "fileVersion": "1.1.8.0",
+            "localPath": "NullFX.CRC.dll"
           }
         }
       },
@@ -538,7 +585,8 @@
           "runtimes/linux-arm/native/libSystem.IO.Ports.Native.so": {
             "rid": "linux-arm",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-arm/native/libSystem.IO.Ports.Native.so"
           }
         }
       },
@@ -547,7 +595,8 @@
           "runtimes/linux-arm64/native/libSystem.IO.Ports.Native.so": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-arm64/native/libSystem.IO.Ports.Native.so"
           }
         }
       },
@@ -556,7 +605,8 @@
           "runtimes/linux-x64/native/libSystem.IO.Ports.Native.so": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-x64/native/libSystem.IO.Ports.Native.so"
           }
         }
       },
@@ -574,7 +624,8 @@
           "runtimes/osx-arm64/native/libSystem.IO.Ports.Native.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/osx-arm64/native/libSystem.IO.Ports.Native.dylib"
           }
         }
       },
@@ -583,7 +634,8 @@
           "runtimes/osx-x64/native/libSystem.IO.Ports.Native.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/osx-x64/native/libSystem.IO.Ports.Native.dylib"
           }
         }
       },
@@ -591,7 +643,8 @@
         "runtime": {
           "lib/net6.0/ICSharpCode.SharpZipLib.dll": {
             "assemblyVersion": "1.4.2.13",
-            "fileVersion": "1.4.2.13"
+            "fileVersion": "1.4.2.13",
+            "localPath": "ICSharpCode.SharpZipLib.dll"
           }
         }
       },
@@ -599,7 +652,8 @@
         "runtime": {
           "lib/netstandard1.3/SimpleBase.dll": {
             "assemblyVersion": "1.3.1.0",
-            "fileVersion": "1.3.1.0"
+            "fileVersion": "1.3.1.0",
+            "localPath": "SimpleBase.dll"
           }
         }
       },
@@ -607,7 +661,8 @@
         "runtime": {
           "lib/netcoreapp3.1/SixLabors.ImageSharp.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.1.3.0"
+            "fileVersion": "2.1.3.0",
+            "localPath": "SixLabors.ImageSharp.dll"
           }
         }
       },
@@ -619,7 +674,8 @@
         "runtime": {
           "lib/net6.0/SkiaSharp.dll": {
             "assemblyVersion": "2.88.0.0",
-            "fileVersion": "2.88.8.0"
+            "fileVersion": "2.88.8.0",
+            "localPath": "SkiaSharp.dll"
           }
         }
       },
@@ -628,7 +684,8 @@
           "runtimes/osx/native/libSkiaSharp.dylib": {
             "rid": "osx",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/osx/native/libSkiaSharp.dylib"
           }
         }
       },
@@ -637,17 +694,20 @@
           "runtimes/win-arm64/native/libSkiaSharp.dll": {
             "rid": "win-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-arm64/native/libSkiaSharp.dll"
           },
           "runtimes/win-x64/native/libSkiaSharp.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x64/native/libSkiaSharp.dll"
           },
           "runtimes/win-x86/native/libSkiaSharp.dll": {
             "rid": "win-x86",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x86/native/libSkiaSharp.dll"
           }
         }
       },
@@ -658,11 +718,13 @@
         "runtime": {
           "lib/net6.0/SkiaSharp.SceneGraph.dll": {
             "assemblyVersion": "2.88.0.0",
-            "fileVersion": "2.88.8.0"
+            "fileVersion": "2.88.8.0",
+            "localPath": "SkiaSharp.SceneGraph.dll"
           },
           "lib/net6.0/SkiaSharp.Skottie.dll": {
             "assemblyVersion": "2.88.0.0",
-            "fileVersion": "2.88.8.0"
+            "fileVersion": "2.88.8.0",
+            "localPath": "SkiaSharp.Skottie.dll"
           }
         }
       },
@@ -673,7 +735,8 @@
         "runtime": {
           "lib/netcoreapp3.1/SkiaSharp.Views.Desktop.Common.dll": {
             "assemblyVersion": "2.88.0.0",
-            "fileVersion": "2.88.8.0"
+            "fileVersion": "2.88.8.0",
+            "localPath": "SkiaSharp.Views.Desktop.Common.dll"
           }
         }
       },
@@ -685,7 +748,8 @@
         "runtime": {
           "lib/netcoreapp3.1/SkiaSharp.Views.WPF.dll": {
             "assemblyVersion": "2.88.0.0",
-            "fileVersion": "2.88.8.0"
+            "fileVersion": "2.88.8.0",
+            "localPath": "SkiaSharp.Views.WPF.dll"
           }
         }
       },
@@ -697,7 +761,8 @@
         "runtime": {
           "lib/netstandard2.0/SQLitePCLRaw.batteries_v2.dll": {
             "assemblyVersion": "2.1.7.2151",
-            "fileVersion": "2.1.7.2151"
+            "fileVersion": "2.1.7.2151",
+            "localPath": "SQLitePCLRaw.batteries_v2.dll"
           }
         }
       },
@@ -705,7 +770,8 @@
         "runtime": {
           "lib/netstandard2.0/SQLitePCLRaw.core.dll": {
             "assemblyVersion": "2.1.7.2151",
-            "fileVersion": "2.1.7.2151"
+            "fileVersion": "2.1.7.2151",
+            "localPath": "SQLitePCLRaw.core.dll"
           }
         }
       },
@@ -714,107 +780,128 @@
           "runtimes/browser-wasm/nativeassets/net7.0/e_sqlcipher.a": {
             "rid": "browser-wasm",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/browser-wasm/nativeassets/net7.0/e_sqlcipher.a"
           },
           "runtimes/linux-arm/native/libe_sqlcipher.so": {
             "rid": "linux-arm",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-arm/native/libe_sqlcipher.so"
           },
           "runtimes/linux-arm64/native/libe_sqlcipher.so": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-arm64/native/libe_sqlcipher.so"
           },
           "runtimes/linux-armel/native/libe_sqlcipher.so": {
             "rid": "linux-armel",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-armel/native/libe_sqlcipher.so"
           },
           "runtimes/linux-mips64/native/libe_sqlcipher.so": {
             "rid": "linux-mips64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-mips64/native/libe_sqlcipher.so"
           },
           "runtimes/linux-musl-arm/native/libe_sqlcipher.so": {
             "rid": "linux-musl-arm",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-musl-arm/native/libe_sqlcipher.so"
           },
           "runtimes/linux-musl-arm64/native/libe_sqlcipher.so": {
             "rid": "linux-musl-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-musl-arm64/native/libe_sqlcipher.so"
           },
           "runtimes/linux-musl-s390x/native/libe_sqlcipher.so": {
             "rid": "linux-musl-s390x",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-musl-s390x/native/libe_sqlcipher.so"
           },
           "runtimes/linux-musl-x64/native/libe_sqlcipher.so": {
             "rid": "linux-musl-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-musl-x64/native/libe_sqlcipher.so"
           },
           "runtimes/linux-ppc64le/native/libe_sqlcipher.so": {
             "rid": "linux-ppc64le",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-ppc64le/native/libe_sqlcipher.so"
           },
           "runtimes/linux-s390x/native/libe_sqlcipher.so": {
             "rid": "linux-s390x",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-s390x/native/libe_sqlcipher.so"
           },
           "runtimes/linux-x64/native/libe_sqlcipher.so": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-x64/native/libe_sqlcipher.so"
           },
           "runtimes/linux-x86/native/libe_sqlcipher.so": {
             "rid": "linux-x86",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-x86/native/libe_sqlcipher.so"
           },
           "runtimes/maccatalyst-arm64/native/libe_sqlcipher.dylib": {
             "rid": "maccatalyst-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/maccatalyst-arm64/native/libe_sqlcipher.dylib"
           },
           "runtimes/maccatalyst-x64/native/libe_sqlcipher.dylib": {
             "rid": "maccatalyst-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/maccatalyst-x64/native/libe_sqlcipher.dylib"
           },
           "runtimes/osx-arm64/native/libe_sqlcipher.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/osx-arm64/native/libe_sqlcipher.dylib"
           },
           "runtimes/osx-x64/native/libe_sqlcipher.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/osx-x64/native/libe_sqlcipher.dylib"
           },
           "runtimes/win-arm/native/e_sqlcipher.dll": {
             "rid": "win-arm",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-arm/native/e_sqlcipher.dll"
           },
           "runtimes/win-arm64/native/e_sqlcipher.dll": {
             "rid": "win-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-arm64/native/e_sqlcipher.dll"
           },
           "runtimes/win-x64/native/e_sqlcipher.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x64/native/e_sqlcipher.dll"
           },
           "runtimes/win-x86/native/e_sqlcipher.dll": {
             "rid": "win-x86",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x86/native/e_sqlcipher.dll"
           }
         }
       },
@@ -825,7 +912,8 @@
         "runtime": {
           "lib/net6.0-windows7.0/SQLitePCLRaw.provider.e_sqlcipher.dll": {
             "assemblyVersion": "2.1.7.2151",
-            "fileVersion": "2.1.7.2151"
+            "fileVersion": "2.1.7.2151",
+            "localPath": "SQLitePCLRaw.provider.e_sqlcipher.dll"
           }
         }
       },
@@ -833,7 +921,8 @@
         "runtime": {
           "lib/net5.0/SimpleTcp.dll": {
             "assemblyVersion": "2.4.0.0",
-            "fileVersion": "2.4.0.0"
+            "fileVersion": "2.4.0.0",
+            "localPath": "SimpleTcp.dll"
           }
         }
       },
@@ -844,7 +933,8 @@
         "runtime": {
           "lib/net7.0/System.IO.Ports.dll": {
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.22.51805"
+            "fileVersion": "7.0.22.51805",
+            "localPath": "System.IO.Ports.dll"
           }
         },
         "runtimeTargets": {
@@ -852,13 +942,15 @@
             "rid": "unix",
             "assetType": "runtime",
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.22.51805"
+            "fileVersion": "7.0.22.51805",
+            "localPath": "runtimes/unix/lib/net7.0/System.IO.Ports.dll"
           },
           "runtimes/win/lib/net7.0/System.IO.Ports.dll": {
             "rid": "win",
             "assetType": "runtime",
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.22.51805"
+            "fileVersion": "7.0.22.51805",
+            "localPath": "runtimes/win/lib/net7.0/System.IO.Ports.dll"
           }
         }
       },
@@ -869,7 +961,8 @@
         "runtime": {
           "lib/net6.0/System.Linq.Async.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.1.35981"
+            "fileVersion": "6.0.1.35981",
+            "localPath": "System.Linq.Async.dll"
           }
         }
       },
@@ -877,7 +970,8 @@
         "runtime": {
           "lib/net7.0/System.Management.dll": {
             "assemblyVersion": "7.0.0.2",
-            "fileVersion": "7.0.723.27404"
+            "fileVersion": "7.0.723.27404",
+            "localPath": "System.Management.dll"
           }
         },
         "runtimeTargets": {
@@ -885,7 +979,8 @@
             "rid": "win",
             "assetType": "runtime",
             "assemblyVersion": "7.0.0.2",
-            "fileVersion": "7.0.723.27404"
+            "fileVersion": "7.0.723.27404",
+            "localPath": "runtimes/win/lib/net7.0/System.Management.dll"
           }
         }
       },
@@ -893,7 +988,8 @@
         "runtime": {
           "lib/net5.0/System.Reactive.dll": {
             "assemblyVersion": "5.0.0.0",
-            "fileVersion": "5.0.0.1"
+            "fileVersion": "5.0.0.1",
+            "localPath": "System.Reactive.dll"
           }
         }
       },
@@ -903,19 +999,22 @@
             "rid": "linux-arm",
             "assetType": "runtime",
             "assemblyVersion": "0.2.0.0",
-            "fileVersion": "0.2.0.0"
+            "fileVersion": "0.2.0.0",
+            "localPath": "runtimes/linux-arm/lib/netstandard2.0/Tmds.LibC.dll"
           },
           "runtimes/linux-arm64/lib/netstandard2.0/Tmds.LibC.dll": {
             "rid": "linux-arm64",
             "assetType": "runtime",
             "assemblyVersion": "0.2.0.0",
-            "fileVersion": "0.2.0.0"
+            "fileVersion": "0.2.0.0",
+            "localPath": "runtimes/linux-arm64/lib/netstandard2.0/Tmds.LibC.dll"
           },
           "runtimes/linux-x64/lib/netstandard2.0/Tmds.LibC.dll": {
             "rid": "linux-x64",
             "assetType": "runtime",
             "assemblyVersion": "0.2.0.0",
-            "fileVersion": "0.2.0.0"
+            "fileVersion": "0.2.0.0",
+            "localPath": "runtimes/linux-x64/lib/netstandard2.0/Tmds.LibC.dll"
           }
         }
       },
@@ -923,7 +1022,8 @@
         "runtime": {
           "lib/netcoreapp3.0/WpfAnimatedGif.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.0.2.0"
+            "fileVersion": "2.0.2.0",
+            "localPath": "WpfAnimatedGif.dll"
           }
         }
       },
@@ -935,7 +1035,8 @@
         "runtime": {
           "lib/netcoreapp3.1/XamlFlair.WPF.dll": {
             "assemblyVersion": "1.2.13.0",
-            "fileVersion": "1.2.13.0"
+            "fileVersion": "1.2.13.0",
+            "localPath": "XamlFlair.WPF.dll"
           }
         }
       },
@@ -943,7 +1044,8 @@
         "runtime": {
           "lib/net7.0/zxing.dll": {
             "assemblyVersion": "0.16.9.0",
-            "fileVersion": "0.16.9.0"
+            "fileVersion": "0.16.9.0",
+            "localPath": "zxing.dll"
           }
         }
       },
@@ -954,7 +1056,8 @@
         "runtime": {
           "lib/net7.0/ZXing.Windows.Compatibility.dll": {
             "assemblyVersion": "0.16.12.0",
-            "fileVersion": "0.16.12.0"
+            "fileVersion": "0.16.12.0",
+            "localPath": "ZXing.Windows.Compatibility.dll"
           }
         }
       },
@@ -1102,7 +1205,7 @@
     }
   },
   "libraries": {
-    "TWO POS/1.0.0.83": {
+    "TWO POS/1.0.0.85": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

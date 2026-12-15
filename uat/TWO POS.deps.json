@@ -6,7 +6,7 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v7.0": {
-      "TWO POS/1.0.0.85": {
+      "TWO POS/1.0.0.86": {
         "dependencies": {
           "CommunityToolkit.Mvvm": "8.2.2",
           "ESCPOS_NET": "3.0.0",
@@ -1205,7 +1205,7 @@
     }
   },
   "libraries": {
-    "TWO POS/1.0.0.85": {
+    "TWO POS/1.0.0.86": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

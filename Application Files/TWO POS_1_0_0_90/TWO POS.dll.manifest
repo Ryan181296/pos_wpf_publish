@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
-  <asmv1:assemblyIdentity name="TWO POS.exe" version="1.0.0.88" publicKeyToken="0000000000000000" language="en" processorArchitecture="msil" type="win32" />
+  <asmv1:assemblyIdentity name="TWO POS.exe" version="1.0.0.90" publicKeyToken="0000000000000000" language="en" processorArchitecture="msil" type="win32" />
   <description asmv2:iconFile="applicationIcon.ico" xmlns="urn:schemas-microsoft-com:asm.v1" />
   <application />
   <entryPoint>
@@ -411,7 +411,7 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>CaN+DGoTD8puWw9PEMMnCsbTasHROTGdfwrfL7OQKlY=</dsig:DigestValue>
+      <dsig:DigestValue>GxpBxQeK/PUvm8QKFtls1l7gHqQXRNGmah+H1jcReBo=</dsig:DigestValue>
     </hash>
   </file>
   <file name="FFImageLoading.Compat.dll" size="202240">
@@ -843,7 +843,7 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>sDLUqdR025xRgh01vdidHkHcylt9n2tnCASwyg0Swu0=</dsig:DigestValue>
+      <dsig:DigestValue>9d+OTVa3VmDtXYaeRJUrovq1Kmt6DBQfRJla9XNrUns=</dsig:DigestValue>
     </hash>
   </file>
   <file name="PosNet.DataAccess.dll" size="122880">
@@ -852,7 +852,7 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>1iKSCdzY2fYlojKGqzxKC0dvq5mSntcvbfE7PhTqjqU=</dsig:DigestValue>
+      <dsig:DigestValue>KeYLg2kd/pMXrrgbM1x5YmCeJ5hmG+GssLS8+xYX5Gc=</dsig:DigestValue>
     </hash>
   </file>
   <file name="PosNet.Models.dll" size="537600">
@@ -861,7 +861,7 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>4OKsSTlDzrvhRgQMb0Yhn9uit2JL2KQZzdVcE7WjJ60=</dsig:DigestValue>
+      <dsig:DigestValue>P5AC7ADodoCHswb/uFeUugI2Euk5Ggm9CJjxToFMVm8=</dsig:DigestValue>
     </hash>
   </file>
   <file name="PosNet.PrintHelper.dll" size="17408">
@@ -870,7 +870,7 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>bsk9w/HBvIvv3pKOb+D0Jc4mGYbyGFM6swsXasWzfKc=</dsig:DigestValue>
+      <dsig:DigestValue>PJg+ruOPvtwmxivbqry4QMoM77x9Os6G3+uzgD6/krc=</dsig:DigestValue>
     </hash>
   </file>
   <file name="PosNet.Sercurity.dll" size="7168">
@@ -879,7 +879,7 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>tztrNeysMksPJBkZcKsjR5YPXKIxSy6NXxccAHY1CtY=</dsig:DigestValue>
+      <dsig:DigestValue>pgtP2KHnq4rbxskASepjlzHRj1NcHElY5gK3zMGMKD0=</dsig:DigestValue>
     </hash>
   </file>
   <file name="PosNet.Utils.dll" size="13312">
@@ -888,7 +888,7 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>G/fY2esVQGsCC0JIbFKNpvMhx9ma72OyygX42RBkZRo=</dsig:DigestValue>
+      <dsig:DigestValue>e9kxTQchONUx4jiLmra6flqLD+6FToLy25CctM6U4C0=</dsig:DigestValue>
     </hash>
   </file>
   <file name="PosNet.VFDS.dll" size="8704">
@@ -897,7 +897,7 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>nsWBXlAI83ai0IihBDSNPNsh1LY1ETvASnmLkRrCx0U=</dsig:DigestValue>
+      <dsig:DigestValue>e6vt+P1APIu0SgtnglWId+T0kjIJf5l83aq9roT59NA=</dsig:DigestValue>
     </hash>
   </file>
   <file name="PosNet.WebApp.dll" size="22016">
@@ -906,7 +906,7 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>C9QVvSk4h+uNAl62cZtqnOzzITHUXpqNyUSKIvA3GZA=</dsig:DigestValue>
+      <dsig:DigestValue>7nWIMWEo8Whf0GOFLtoaChUdBSa7mVRjuOTdcRa9b2M=</dsig:DigestValue>
     </hash>
   </file>
   <file name="PosNet.WebApp.exe" size="157696">
@@ -915,7 +915,7 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>jZKC68y2pq0DrShVM0IQuv+Zc4sHOge5eYg2QVcgNR0=</dsig:DigestValue>
+      <dsig:DigestValue>HO/GKNZWASe5uLCad9LF3Im6BwrIKyrb5xcPeY1BB80=</dsig:DigestValue>
     </hash>
   </file>
   <file name="SQLitePCLRaw.batteries_v2.dll" size="5120">
@@ -1068,16 +1068,16 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>zealK9cnZPCc9r4mfvOr70apQfRNbV2pQy4uDY9pZc8=</dsig:DigestValue>
+      <dsig:DigestValue>xEqcdE0Xht6LxFyy+Shl7SGSN7og5H/GSrh7TBc5xv0=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="TWO POS.dll" size="2194944">
+  <file name="TWO POS.dll" size="2194432">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>0OlYfOBxHRORj+3kTkBmhBNlD1wZitEuFCn0pAGTCj8=</dsig:DigestValue>
+      <dsig:DigestValue>Nsgm1REdy90jcsVNVCovsmLZER+ZTXYqNyeNkG9Z0cI=</dsig:DigestValue>
     </hash>
   </file>
   <file name="TWO POS.exe" size="324096">
@@ -1086,7 +1086,7 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>iKsaSG4sOPu9R38ozBhytiU//3SvwZtWK67VXsFGlgo=</dsig:DigestValue>
+      <dsig:DigestValue>+f8b+2X+ADQZ9i4IzQCOmFlbI0wYsoR7a5KqNqY8lC0=</dsig:DigestValue>
     </hash>
   </file>
   <file name="TWO POS.runtimeconfig.json" size="533">
@@ -1104,7 +1104,7 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>4Gs90C/FGuRfaxCW90fkv/NN57J0R5eRRGpcFY90FYc=</dsig:DigestValue>
+      <dsig:DigestValue>WXdwgl+C7/Hofq/9I/ndS3x8/b/8wExcqsB1vcwfazU=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WpfAnimatedGif.dll" size="43008">
@@ -1500,7 +1500,7 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>cTUf6o5SM+AcTglxoc271K/072uUGCjWKihrhtvZ2Ds=</dsig:DigestValue>
+      <dsig:DigestValue>46uBnOmAmaADMtQXx/W4pMPi+ndbgDysXksb14KE4og=</dsig:DigestValue>
     </hash>
   </file>
   <file name="zxing.dll" size="505856">
